@@ -27,7 +27,10 @@ Student Performance dataset, mathematics file (student-mat.csv). It has 395 stud
 - Final grade, paid vs not paid: 11.43 vs 11.61, difference −0.19 (95% CI −0.86 to 0.48), Welch p = 0.585
 - Pass rate: 75.1% vs 73.4%, chi-square p = 0.70
 - Regression adjusted for G1 and controls: paid coefficient −0.17, p = 0.31, R² = 0.81
-- With the 38 zero grades left in, paid appears to help (+0.94, p = 0.038), so preprocessing changes the conclusion
+- With the 38 zero grades left in, the paid group averages more (+0.94, p = 0.038), so preprocessing changes the conclusion
 
 ## How to reproduce
-Open the notebook in Google Colab and upload the two CSV files from `data/`, or open the Excel workbook. All workbook results are live formulas.
+Open the notebook in Google Colab and upload the two CSV files from `data/`, or open the Excel workbook. The workbook includes live analysis formulas and a native Excel PivotTable. On Tuition_Pivot, filter Grade status to Positive to compare the 357 positive records, or select all to compare all 395. Zero is a recorded value; the dataset does not specify its cause.
+
+## Presentation
+[Download the PowerPoint](presentation/Learning_Comparison_Presentation.pptx).
