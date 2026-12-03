@@ -1,4 +1,4 @@
-# Do Extra Paid Classes Improve Mathematics Grades?
+# Extra Paid Mathematics Classes and Final Grades
 
 A learning comparison using the Student Performance (mathematics) dataset.
 Statistics project, Golden Gate University.
@@ -23,7 +23,7 @@ Student Performance dataset, mathematics file (student-mat.csv). It has 395 stud
 | analysis | Student_Performance_Statistical_Analysis.ipynb | Python notebook reproducing the analysis, with extra checks (Mann–Whitney, Spearman, Cramér's V, Breusch–Pagan, VIF) |
 | figures | fig1 to fig4 | Figures used in the paper |
 
-## Main results (n = 357)
+## Results for the full sample and positive-grade subset
 - Final grade, paid vs not paid: 11.43 vs 11.61, difference −0.19 (95% CI −0.86 to 0.48), Welch p = 0.585
 - Pass rate: 75.1% vs 73.4%, chi-square p = 0.70
 - Regression adjusted for G1 and controls: paid coefficient −0.17, p = 0.31, R² = 0.81
@@ -34,3 +34,5 @@ Open the notebook in Google Colab and upload the two CSV files from `data/`, or 
 
 ## Presentation
 [Download the PowerPoint](presentation/Learning_Comparison_Presentation.pptx).
+
+Section 13 of the Colab notebook reproduces the paper model before showing the extended HC3 model with school and sex. The Excel workbook supports review of the calculations.
